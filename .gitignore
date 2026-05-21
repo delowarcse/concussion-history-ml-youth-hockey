@@ -1,0 +1,22 @@
+# Manuscript drafts (kept locally, not published)
+*.docx
+
+# Data files (privacy-restricted)
+S2P_Combined_*.csv
+
+# Claude Code local settings
+.claude/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
