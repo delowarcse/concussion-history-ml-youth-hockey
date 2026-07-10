@@ -25,8 +25,9 @@ This code is published to support transparency and reproducibility of the analys
 | `FeatureImportance_Startified_K-Fold_All_Combined20052026.ipynb` | Feature-importance notebook. Computes per-feature SHAP-based importances across stratified folds for each classical ML model and exports per-model CSV summaries (mean and standard deviation across folds, plus the total variation explained by the top features). |
 | `FeatureImportance_Startified_K-Fold_All_Combined20052026.html` | Rendered HTML of the feature-importance notebook. |
 | `cliffs_delta.m` | Function to compute Cliff's delta |
-| `descriptives_EffectSizes_ROC_AUC_PR_AUC.m` | Script that calculates the reported descriptives |
+| `Code for descriptives_EffectSizes_ROC_AUC_PR_AUC.m` | Script that calculates the reported descriptives |
 
+Matlab function to calculate Cliff's delta, Cohen's d, and ROC/PR AUC for the individual clinical and robotic parameters
 
 ## 3. Models evaluated
 
