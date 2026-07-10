@@ -1,4 +1,4 @@
-# Machine Learning and Deep Learning Models for Concussion History Classification in Youth Ice Hockey Players
+# Machine and deep learning models do not distinguish concussion history from clinical and robotic assessments in youth ice hockey players
 
 This repository contains the analysis code accompanying the manuscript:
 
@@ -24,6 +24,8 @@ This code is published to support transparency and reproducibility of the analys
 | `Reviewer_Tyler_CombinedData_Models_Stratified-CV01_Metrices_ROC_PR-Curve_AfterImputation_02_H.html` | Rendered HTML of the main notebook (read-only view of code, output, and figures; no Python environment required). |
 | `FeatureImportance_Startified_K-Fold_All_Combined20052026.ipynb` | Feature-importance notebook. Computes per-feature SHAP-based importances across stratified folds for each classical ML model and exports per-model CSV summaries (mean and standard deviation across folds, plus the total variation explained by the top features). |
 | `FeatureImportance_Startified_K-Fold_All_Combined20052026.html` | Rendered HTML of the feature-importance notebook. |
+| `cliffs_delta.m` | Function to compute Cliff's delta |
+| `descriptives_EffectSizes_ROC_AUC_PR_AUC.m` | Script that calculates the reported descriptives |
 
 
 ## 3. Models evaluated
@@ -54,8 +56,8 @@ The notebooks expect two CSV files in the working directory:
 
 | File | Contents |
 | --- | --- |
-| `S2P_Combined_WithHistory_20260111_TC.csv` | Participants with prior concussion history. One row per participant; columns are the robotic and clinical features. |
-| `S2P_Combined_NoHistory_20260111_TC.csv` | Participants without prior concussion history. Same column schema. |
+| `S2P_Combined_WithHistory.csv` | participants with a history of concussion. One row per participant; columns are the robotic and clinical features. |
+| `S2P_Combined_NoHistory.csv` | participants without a history of concussion. Same column schema. |
 
 The notebook concatenates the two files, appends a `data_type` label (1 = concussion history, 0 = no concussion history), standardizes all features with `StandardScaler`, and feeds them into the cross-validation loop. Missing values were imputed prior to model fitting (the filename suffix `_AfterImputation_` reflects that the input CSVs already contain the imputed values).
 
