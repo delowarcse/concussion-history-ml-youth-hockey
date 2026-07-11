@@ -1,8 +1,6 @@
-# Machine and deep learning models do not distinguish concussion history from clinical and robotic assessments in youth ice hockey players
+# Machine and deep learning models to classify history of concussion in youth ice hockey players
 
-This repository contains the analysis code accompanying the manuscript:
-
-"Machine learning and deep learning models do not distinguish concussion history in clinically asymptomatic youth ice hockey players using clinical and robotic data."
+This repository contains the analysis code accompanying for Machine learning and deep learning models to classify concussion history in clinically asymptomatic youth ice hockey players using clinical and robotic data.
 
 The code trains and evaluates five machine learning (ML) classifiers and one deep learning (DL) classifier to predict prior concussion history (yes / no) in Under-13 ice hockey players, using parameters derived from five upper-limb Kinarm robotic tasks and clinical assessments (pre-season questionnaire and SCAT3).
 
